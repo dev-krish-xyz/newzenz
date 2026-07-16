@@ -1,4 +1,6 @@
-const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "919999999999";
+const WHATSAPP_NUMBER = (
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "919999999999"
+).replace(/\D/g, "");
 
 export function productOrderLink(productName: string): string {
   const msg = encodeURIComponent(`Hi! I'd like to order: ${productName}`);
