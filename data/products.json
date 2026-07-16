@@ -1,0 +1,201 @@
+[
+  {
+    "id": "1",
+    "name": "Twisted Hourglass Lamp",
+    "description": "Elegant hourglass-form table lamp with spiral ribbed texture. Diffuses warm ambient light beautifully across any room.",
+    "category": "Home Decor",
+    "material": "PLA+",
+    "dimensions": "110 × 110 × 220 mm",
+    "printTime": "8h 30m",
+    "price": 1299,
+    "images": [
+      { "url": "/products/lamp-hourglass.jpg", "alt": "Twisted hourglass table lamp with sand texture and warm glow" }
+    ],
+    "featured": true,
+    "available": true,
+    "createdAt": "2026-06-01T00:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "Moon Lamp",
+    "description": "Hyper-detailed 3D printed moon surface lamp. RGB color modes. Available with curved wooden stand or matte cylindrical base.",
+    "category": "Home Decor",
+    "material": "PLA+",
+    "dimensions": "Ø 150 mm",
+    "printTime": "10h 00m",
+    "price": 1499,
+    "images": [
+      { "url": "/products/lamp-moon-pink.jpg", "alt": "Moon lamp on curved wooden stand with warm pink-amber glow" },
+      { "url": "/products/lamp-moon-white.jpg", "alt": "Moon lamp on black cylindrical base with cool white light" }
+    ],
+    "featured": true,
+    "available": true,
+    "createdAt": "2026-06-02T00:00:00Z"
+  },
+  {
+    "id": "3",
+    "name": "Spiral Glow Lamp",
+    "description": "Organic flowing spiral table lamp that casts a dreamy warm glow. A modern art piece for any desk or shelf.",
+    "category": "Home Decor",
+    "material": "PETG",
+    "dimensions": "Ø 140 × 200 mm",
+    "printTime": "9h 15m",
+    "price": 1199,
+    "images": [
+      { "url": "/products/lamp-spiral.jpg", "alt": "Spiral glow table lamp with warm yellow ambient light on desk" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-03T00:00:00Z"
+  },
+  {
+    "id": "4",
+    "name": "Bow Vanity Organizer",
+    "description": "Chic desk organizer with wavy texture and signature bow accent. Available as single tall cup or triple-cup vanity set.",
+    "category": "Toys & Collectibles",
+    "material": "Silk PLA",
+    "dimensions": "Ø 90 × 180 mm (single)",
+    "printTime": "5h 30m",
+    "price": 699,
+    "images": [
+      { "url": "/products/organizer-bow-tall.jpg", "alt": "Pearl silk wavy single organizer cup with bow accent" },
+      { "url": "/products/organizer-bow-triple.jpg", "alt": "Triple-cup bow vanity organizer holding makeup brushes" }
+    ],
+    "featured": true,
+    "available": true,
+    "createdAt": "2026-06-04T00:00:00Z"
+  },
+  {
+    "id": "5",
+    "name": "Custom Name Keychain",
+    "description": "Personalized 3D printed name keychain in your choice of color, font, and text. Perfect gift for any occasion.",
+    "category": "Personalized Gifts",
+    "material": "PLA+",
+    "dimensions": "60–120 × 20 mm",
+    "printTime": "1h 00m",
+    "price": 199,
+    "images": [
+      { "url": "/products/keychain-names.jpg", "alt": "Collection of colorful custom name keychains — Jacob, Hazel, Olivia and more" },
+      { "url": "/products/keychain-name-render.jpg", "alt": "Custom name keychain render in purple and white" },
+      { "url": "/products/keychain-gift.jpg", "alt": "Custom keychain as a gift" }
+    ],
+    "featured": true,
+    "available": true,
+    "createdAt": "2026-06-05T00:00:00Z"
+  },
+  {
+    "id": "6",
+    "name": "Character Phone Stand",
+    "description": "Adorable animal character phone stand that cradles your device at the perfect viewing angle. A delightful desk companion.",
+    "category": "Toys & Collectibles",
+    "material": "PLA+",
+    "dimensions": "90 × 70 × 60 mm",
+    "printTime": "3h 00m",
+    "price": 399,
+    "images": [
+      { "url": "/products/stand-character.jpg", "alt": "Cute cartoon cat character holding a phone as a phone stand" }
+    ],
+    "featured": true,
+    "available": true,
+    "createdAt": "2026-06-06T00:00:00Z"
+  },
+  {
+    "id": "7",
+    "name": "Quilted Brush Holder",
+    "description": "Fashion-forward makeup brush holder with quilted diamond texture and looped handle. Stores 10+ brushes upright.",
+    "category": "Toys & Collectibles",
+    "material": "Silk PLA",
+    "dimensions": "Ø 100 × 150 mm",
+    "printTime": "4h 45m",
+    "price": 599,
+    "images": [
+      { "url": "/products/organizer-quilted.jpg", "alt": "Pink quilted makeup brush holder with loop handle on marble vanity" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-07T00:00:00Z"
+  },
+  {
+    "id": "8",
+    "name": "Modern Phone Stand",
+    "description": "Minimalist adjustable phone stand with integrated AirPods tray. Available in matte black or champagne gold.",
+    "category": "Toys & Collectibles",
+    "material": "PLA+",
+    "dimensions": "100 × 80 × 130 mm",
+    "printTime": "2h 45m",
+    "price": 449,
+    "images": [
+      { "url": "/products/stand-modern.jpg", "alt": "Modern minimalist phone stands in matte black and champagne gold" },
+      { "url": "/products/stand-3.jpg", "alt": "Modern phone stand with phone and AirPods" },
+      { "url": "/products/stand-4.jpg", "alt": "Modern phone stand at desk" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-08T00:00:00Z"
+  },
+  {
+    "id": "9",
+    "name": "Lattice Cube Lamp",
+    "description": "Geometric rectangular lamp with intricate S-curve lattice pattern. Creates stunning shadow patterns when illuminated.",
+    "category": "Home Decor",
+    "material": "PLA+",
+    "dimensions": "120 × 80 × 200 mm",
+    "printTime": "7h 45m",
+    "price": 999,
+    "images": [
+      { "url": "/products/lamp-lattice.jpg", "alt": "Rectangular table lamp with S-curve lattice pattern glowing white" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-09T00:00:00Z"
+  },
+  {
+    "id": "10",
+    "name": "Slatted Table Lamp Stand",
+    "description": "Clean architectural lamp stand with vertical slat design. Fits standard LED modules. Warm wood-tone finish.",
+    "category": "Home Decor",
+    "material": "Wood-fill PLA",
+    "dimensions": "100 × 100 × 200 mm",
+    "printTime": "6h 30m",
+    "price": 899,
+    "images": [
+      { "url": "/products/lamp-slatted.jpg", "alt": "Square slatted table lamp stand with warm golden illumination" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-10T00:00:00Z"
+  },
+  {
+    "id": "11",
+    "name": "Dumbbell Keychain",
+    "description": "Miniature hex dumbbell keychain — a unique 3D printed conversation starter for gym enthusiasts.",
+    "category": "Personalized Gifts",
+    "material": "PLA+",
+    "dimensions": "50 × 18 mm",
+    "printTime": "45m",
+    "price": 149,
+    "images": [
+      { "url": "/products/keychain-dumbbell.jpg", "alt": "3D printed miniature hex dumbbell keychain in matte black" },
+      { "url": "/products/keychain-5.jpg", "alt": "Custom keychain designs" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-11T00:00:00Z"
+  },
+  {
+    "id": "12",
+    "name": "Custom Desk Nameplate",
+    "description": "Personalized desk nameplate with integrated pen and card holders. Make a statement in any office or workspace.",
+    "category": "Personalized Gifts",
+    "material": "PLA+",
+    "dimensions": "200 × 60 × 80 mm",
+    "printTime": "4h 30m",
+    "price": 799,
+    "images": [
+      { "url": "/products/nameplate.jpg", "alt": "Customizable desk nameplate with pen holder and card slot" }
+    ],
+    "featured": false,
+    "available": true,
+    "createdAt": "2026-06-12T00:00:00Z"
+  }
+]
